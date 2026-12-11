@@ -971,3 +971,25 @@ header {
 .project-card h3 a:hover {
     color: #D4AF37;
 }
+/* =====================================
+   LIEN ADMINISTRATION - PAGES CMS
+===================================== */
+
+.nav-links a.admin-link {
+    color: var(--rose-fonce);
+    border: 1px solid var(--rose-fonce);
+    border-radius: 20px;
+    padding: 8px 13px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a.admin-link::after {
+    display: none;
+}
+
+.nav-links a.admin-link:hover {
+    background: var(--rose-fonce);
+    color: #FFFFFF;
+}

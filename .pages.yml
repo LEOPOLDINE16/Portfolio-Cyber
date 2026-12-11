@@ -1,0 +1,44 @@
+media:
+  input: images/projets
+  output: /images/projets
+
+content:
+  - name: projects
+    label: Projets
+    type: file
+    path: data/projets.json
+    list: true
+    fields:
+      - name: title
+        label: Titre du projet
+        type: string
+        required: true
+
+      - name: category
+        label: Catégorie
+        type: string
+
+      - name: symbol
+        label: Symbole
+        type: string
+
+      - name: description
+        label: Description
+        type: text
+
+      - name: tags
+        label: Technologies et compétences
+        type: string
+        list: true
+
+      - name: page_url
+        label: Page détaillée
+        type: string
+
+      - name: github_url
+        label: Lien GitHub
+        type: string
+
+      - name: visible
+        label: Afficher sur le portfolio
+        type: boolean

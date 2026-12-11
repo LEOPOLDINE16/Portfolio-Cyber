@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Mini-SOC - Détection d'activités suspectes",
+    "category": "CYBERSÉCURITÉ",
+    "symbol": "🛡️",
+    "description": "Mise en place d'un mini-SOC pour surveiller des événements, analyser les logs et détecter des comportements suspects à l'aide de scénarios de tests.",
+    "tags": ["Linux", "Logs", "Python", "Détection"],
+    "page_url": "minisoc.html",
+    "github_url": "https://github.com/LEOPOLDINE16/Mini-SOC",
+    "visible": true
+  },
+  {
+    "title": "WordPress multi-conteneurs sécurisé",
+    "category": "DEVOPS & SÉCURITÉ",
+    "symbol": "🔐",
+    "description": "Déploiement d'une architecture avec Docker Compose, réseau interne, reverse proxy Nginx, TLS 1.3 et limitation des tentatives de connexion.",
+    "tags": ["Docker Compose", "Nginx", "TLS 1.3", "Hardening"],
+    "page_url": "wordpress.html",
+    "github_url": "",
+    "visible": true
+  },
+  {
+    "title": "Stockage objet S3 haute disponibilité",
+    "category": "CLOUD & STOCKAGE",
+    "symbol": "☁️",
+    "description": "Mise en place d'une architecture Garage S3 à trois nœuds répartis sur trois zones, avec réplication et tests de continuité en cas de perte d'une zone.",
+    "tags": ["Garage S3", "Linux", "AWS CLI", "HA"],
+    "page_url": "garage.html",
+    "github_url": "",
+    "visible": true
+  },
+  {
+    "title": "Analyse forensique d'application mobile",
+    "category": "FORENSIQUE",
+    "symbol": "🔎",
+    "description": "Analyse statique et dynamique d'une application mobile afin d'identifier des risques de sécurité et d'étudier son comportement.",
+    "tags": ["MobSF", "Android", "Forensique"],
+    "page_url": "mobsf.html",
+    "github_url": "",
+    "visible": true
+  },
+  {
+    "title": "Etude comparative d'outils de supervision",
+    "category": "SUPERVISION",
+    "symbol": "📈",
+    "description": "Comparaison de Zabbix, PRTG et MRTG à travers des capteurs SNMP, des alertes et des graphiques de supervision.",
+    "tags": ["Zabbix", "PRTG", "MRTG", "SNMP"],
+    "page_url": "",
+    "github_url": "",
+    "visible": true
+  },
+  {
+    "title": "Interconnexion de deux campus par VPN IPsec",
+    "category": "RÉSEAUX",
+    "symbol": "🌐",
+    "description": "Mise en place d'un tunnel IPsec avec pfSense pour sécuriser les échanges entre deux campus, et analyse du trafic ESP avec Wireshark.",
+    "tags": ["pfSense", "IPsec", "Wireshark", "GNS3"],
+    "page_url": "",
+    "github_url": "",
+    "visible": true
+  }
+]
